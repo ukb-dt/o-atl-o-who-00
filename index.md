@@ -50,6 +50,6 @@ Perfect — let’s merge **ATL passenger flow** with the AI pentad to make the 
 
 Essentially, **ATL is a physical instantiation of an agentic + generative system integrated into an embodied loop**, which explains both **capacity** (busiest airport) and **experience** (feels smooth to passengers).
 
-I can also **draw a flow-rate version** showing “passenger throughput per concourse” alongside AI function — literally a dE/dt map if you want it super quantitative.
+I can also **draw a [flow-rate](https://ukb-dt.github.io/o-atl-o-who-01/) version** showing “passenger throughput per concourse” alongside AI function — literally a dE/dt map if you want it super quantitative.
 
 Do you want me to do that?
